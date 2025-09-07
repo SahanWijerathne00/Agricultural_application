@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Admin Dashboard</title>
+    <link rel="stylesheet" href="css/signup.css" />
+  </head>
+  <body>
+    <div class="signup-container">
+      <div class="signup-box">
+        <h2>Sign Up</h2>
+        <form id="signupForm">
+          <!-- Name -->
+          <div class="textbox">
+            <input type="text" id="name" placeholder="Full Name" required />
+          </div>
+          <!-- Role (Admin/Officer) -->
+          <div class="textbox">
+            <select id="role" required>
+              <option value="" disabled selected>Select Role</option>
+              <option value="admin">Admin</option>
+              <option value="officer">Officer</option>
+            </select>
+          </div>
+          <!-- Email -->
+          <div class="textbox">
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+          <!-- Password -->
+          <div class="textbox">
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <!-- Submit Button -->
+          <div class="button-container">
+            <button type="submit" class="btn">Sign Up</button>
+          </div>
+        </form>
+        <p class="login-text">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="js/signup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and Background */
+body,
+html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    to right,
+    #3498db,
+    #6dd5ed
+  ); /* Blue gradient background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Sign-up Container */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* Sign-up Box */
+.signup-box {
+  width: 350px;
+  padding: 40px;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.9
+  ); /* Semi-transparent white background */
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  text-align: center;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Textbox styling for inputs */
+.textbox {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.textbox input,
+.textbox select {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  color: #333;
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.textbox input:focus,
+.textbox select:focus {
+  background-color: #ffffff;
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Button */
+.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  background-color: #3498db; /* Blue background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}
+
+/* Login Text */
+.login-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.login-text a {
+  color: #3498db; /* Blue link */
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline; /* Underline on hover */
+}

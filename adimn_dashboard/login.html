@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-box">
+        <h2>Admin Login</h2>
+        <form id="loginForm">
+          <div class="textbox">
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+          <div class="textbox">
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <div class="button-container">
+            <button type="submit" class="btn">Login</button>
+          </div>
+        </form>
+        <p class="signup-text">
+          Don't have an account? <a href="signup.html">Sign Up</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+      <div class="message-box">
+        <h3>Login Successful!</h3>
+        <p>Welcome back, you're now logged in.</p>
+        <button id="okButton" class="btn">OK</button>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>

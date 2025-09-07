@@ -1,0 +1,157 @@
+/* Body and Background */
+body,
+html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url("https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg"); /* Add your background image path here */
+  background-size: cover; /* Ensure the image covers the entire screen */
+  background-position: center center; /* Center the background image */
+  background-repeat: no-repeat; /* Prevent repeating the image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Centering the Login Box */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; /* Ensure full height of the screen */
+}
+
+/* Login Box */
+.login-box {
+  width: 350px;
+  padding: 40px;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.8
+  ); /* Semi-transparent white background */
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Soft shadow around the box */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading (Admin Login) */
+h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Textbox styling for inputs */
+.textbox {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.textbox input {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  color: #333;
+  background-color: #f2f2f2; /* Light grey background */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.textbox input:focus {
+  background-color: #ffffff;
+  border-color: #3498db; /* Blue border on focus */
+  outline: none;
+}
+
+/* Login Button */
+.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  background-color: #3498db; /* Blue background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}
+
+/* Sign-up Text (optional link to sign-up page) */
+.signup-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.signup-text a {
+  color: #3498db; /* Blue link color */
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline; /* Underline on hover */
+}
+
+/* Success Message Styling */
+.success-message {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark background with transparency */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.message-box {
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  width: 350px;
+}
+
+.message-box h3 {
+  color: #2c3e50;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.message-box p {
+  color: #7f8c8d;
+  margin-bottom: 20px;
+}
+
+.message-box .btn {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.message-box .btn:hover {
+  background-color: #2980b9;
+}
